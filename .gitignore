@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+._*
+shots.mjs
+ov.mjs
+fonts-src/
+*.log
+*.xlsx
+.env*
+sheet.sh
+shot.mjs
